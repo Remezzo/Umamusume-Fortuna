@@ -205,7 +205,7 @@ The public build is **hardened**: the source is obfuscated and compiled, the web
 
 <div align="center">
 
-**Fortuna** · part of the **Icarus Suite** · Global only
+**Fortuna** · part of the **Icarus Suite** 
 
 *Not affiliated with Cygames. Umamusume: Pretty Derby is a trademark of its respective owners.*
 
