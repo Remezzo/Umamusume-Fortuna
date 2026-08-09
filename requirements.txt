@@ -1,0 +1,10 @@
+# Reroller runtime deps. Transport is reused from Friend-Snatcher (which shares most of these);
+# keep versions compatible with that checkout.
+fastapi
+uvicorn
+curl_cffi
+msgpack
+pycryptodome
+cryptography
+frida           # in-game identity capture AND the hybrid reroll's live-account capture — needs Admin to attach
+pillow          # full-art downscaling + hybrid game-window screenshots (art still works without it)
