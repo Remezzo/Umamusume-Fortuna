@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎴 Fortuna
+# Fortuna
 
 ### The fully-headless account reroller for **Umamusume: Pretty Derby (Global)**
 
