@@ -6,7 +6,7 @@
 
 *Mint accounts, spend every carat on the banner you want, and harvest SSRs — all over the game's own API, with the game closed.*
 
-[![Version](https://img.shields.io/badge/version-1.3.0-e8e8e8?style=for-the-badge)](https://github.com/Remezzo/Umamusume-Fortuna/releases)
+[![Version](https://img.shields.io/badge/version-1.3.1-e8e8e8?style=for-the-badge)](https://github.com/Remezzo/Umamusume-Fortuna/releases)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-2b2b2b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Remezzo/Umamusume-Fortuna/releases)
 [![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/wpbd3hTBDc)
 [![Region](https://img.shields.io/badge/region-Global%20only-e8e8e8?style=for-the-badge)](#-global-only-by-design)
@@ -97,7 +97,7 @@ The result: **dozens of freshly-minted accounts an hour**, each with its full pu
 
 ### Option A — the released build (recommended)
 1. **[Download the latest release](https://github.com/Remezzo/Umamusume-Fortuna/releases/latest)** and unzip it anywhere — keep `Fortuna.exe` and the `runtime` folder together.
-2. **Right-click `Fortuna.exe` → Run as administrator.** It opens your browser to the dashboard automatically. *Double-clicking does **not** elevate, and the one-time identity capture needs elevation to read the game — so start it this way at least for first-time setup.*
+2. Run **`Fortuna.exe`**. It opens your browser to the dashboard automatically. *If the one-time identity capture later fails to read the game, right-click → **Run as administrator** and try again — that's the usual fix, and double-clicking does not elevate.*
 3. **Sign in to Steam** (the account that owns Umamusume) and **capture the device identity** once — one click, one brief game launch. *After this, every reroll runs with the game closed.*
 4. **Pick a banner → set how many accounts → Start reroll.** Watch them land under **Accounts**.
 
@@ -135,7 +135,7 @@ A headless farm trips anti-bot systems faster than a game-gated one, and *consta
 | **Pull rhythm** | Shaped like the in-game loop — tap → skip → results → tap — with the odd long look at the results screen. |
 | **Account tempo** | Each account draws its own speed multiplier, skewed so outliers run *slow*, never suspiciously fast. |
 | **Account floor & breaks** | Every account spans a randomized minimum wall-time; ~1 in 12 is followed by a short break. |
-| **Batch cap** | 50 accounts per run — no infinite loops. **Stop** always responds instantly. |
+| **Batch cap** | 50 accounts per run — no infinite loops. **Stop** halts within a single pull, and the account in flight is still saved with its transfer password. |
 
 In practice each account runs **around a minute** (with the occasional slow one), and a full 50-account batch lands in **roughly an hour**.
 
@@ -180,7 +180,7 @@ Fortuna is dedicated to the **Global** region. There is no JP support, and that'
 
 - **Windows 10 / 11.**
 - **Umamusume: Pretty Derby (Global)** installed via **Steam**, on a Steam account that owns it — needed only for the **one-time** device-identity capture, and briefly after a game patch (which Fortuna now handles by itself).
-- **Administrator** — needed for the one-time identity capture, which reads the running game. **Right-click `Fortuna.exe` → Run as administrator; double-clicking does not elevate.** (The source build's `run.bat` self-elevates for you; the packaged exe does not.) Day-to-day rerolling runs fine without elevation.
+- **Administrator** — *sometimes* needed for the one-time identity capture, which reads the running game. It often works without it (confirmed in the field), but when the attach is refused, elevation is the fix: **right-click `Fortuna.exe` → Run as administrator; double-clicking does not elevate.** (The source build's `run.bat` self-elevates for you; the packaged exe does not.) Day-to-day rerolling never needs it.
 - *(Source build only)* Python 3.11+ and Node.js — installed for you by `setup.ps1`.
 
 ### After a game patch
@@ -218,7 +218,7 @@ python build\pipeline.py            # full release → build\dist\
 
 Fortuna is **proprietary, source-available** software — © 2026 Remezzo, all rights reserved.
 
-You're welcome to **download and use the official release**. You may **not**
+You're welcome to **download and use the official release**, and to read the source. You may **not**
 reuse Fortuna or any part of its code in your own projects, or copy, modify, or redistribute it.
 Full terms in **[LICENSE](LICENSE)**.
 
