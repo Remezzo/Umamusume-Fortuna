@@ -6,7 +6,7 @@
 
 *Mint accounts, spend every carat on the banner you want, and harvest SSRs — all over the game's own API, with the game closed.*
 
-[![Version](https://img.shields.io/badge/version-1.3.1-e8e8e8?style=for-the-badge)](https://github.com/Remezzo/Umamusume-Fortuna/releases)
+[![Version](https://img.shields.io/badge/version-1.3.2-e8e8e8?style=for-the-badge)](https://github.com/Remezzo/Umamusume-Fortuna/releases)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-2b2b2b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Remezzo/Umamusume-Fortuna/releases)
 [![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/wpbd3hTBDc)
 [![Region](https://img.shields.io/badge/region-Global%20only-e8e8e8?style=for-the-badge)](#-global-only-by-design)
