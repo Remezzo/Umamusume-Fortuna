@@ -277,7 +277,7 @@ Plays the game for you through its own protocol, with the game off. Training, da
 <a href="https://sundial.moe/"><img src="docs/suite/sundial.png" alt="Sundial" width="96" height="96" /></a>
 <h3>Sundial</h3>
 <b>The Independent Training loop</b><br /><br />
-Runs the game's own Independent Training on a perpetual loop, career after career, and automates your dailies.<br /><br />
+Runs the game's own Independent Training on a loop, career after career, on up to 30 Global accounts, and does your dailies too.<br /><br />
 <a href="https://sundial.moe/">Website</a> · <a href="https://github.com/Remezzo/Umamusume-Sundial">GitHub</a>
 </td>
 </tr>
@@ -305,6 +305,8 @@ Skip what you've seen, play in your language, and weigh every turn with a live a
 </td>
 </tr>
 </table>
+
+**[One Discord for all of them](https://discord.gg/wpbd3hTBDc)**: releases, help and news.
 
 Also from the suite: **[Un-Follower](https://github.com/Remezzo/Umamusume-Un-Follower)** finds inactive trainers and one-way follows and unfollows them, and **[Club Manager](https://github.com/Remezzo/Umamusume-Fan-Tracker)** tracks clubs and posts a leaderboard to Discord. The suite is built on what **Navigator**, our research rig for the game's protocol, finds.
 

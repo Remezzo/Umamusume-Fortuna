@@ -29,8 +29,10 @@ PLAIN-LANGUAGE SUMMARY  (the formal terms below control in case of any conflict)
    configuration formats, network and file protocols, documentation, and any
    update, patch, or later release. "You" means the individual or entity
    exercising the permission granted in Section 2. "Official Release" means a
-   build of the Software published by the Author on the Author's GitHub release
-   page, in the unmodified form the Author published it.
+   build of the Software published by the Author on
+   https://fortunareroller.com/ or on the Author's GitHub release page,
+   https://github.com/Remezzo/Umamusume-Fortuna/releases, in the unmodified form
+   the Author published it.
 
 2. LIMITED PERMISSION
    Subject to Your full and continuing compliance with this License, the Author
@@ -65,7 +67,8 @@ PLAIN-LANGUAGE SUMMARY  (the formal terms below control in case of any conflict)
          any machine-learning or artificial-intelligence model;
      (g) distribute, publish, mirror, upload, sublicense, sell, rent, lease,
          lend, or otherwise make the Software available to any third party,
-         other than by linking to the Author's official release page;
+         other than by linking to the Author's website or GitHub release
+         page named in Section 1;
      (h) use the Software to provide a service to others, or run it on behalf
          of anyone other than Yourself;
      (i) remove, alter, or obscure any copyright, license, ownership, or
@@ -128,5 +131,5 @@ PLAIN-LANGUAGE SUMMARY  (the formal terms below control in case of any conflict)
 
 12. PERMISSIONS BEYOND THIS LICENSE
    If You want to do something this License does not allow, you must ask. Contact
-   the Author at https://github.com/Remezzo/Umamusume-Fortuna for written
+   the Author on the Fortuna Discord, https://discord.gg/wpbd3hTBDc, for written
    permission.
