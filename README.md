@@ -12,7 +12,6 @@
 [![Website](https://img.shields.io/badge/website-fortunareroller.com-a184f8?style=for-the-badge)](https://fortunareroller.com)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-2b2b2b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Remezzo/Umamusume-Fortuna/releases)
 [![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/wpbd3hTBDc)
-[![Region](https://img.shields.io/badge/region-Global%20only-e8e8e8?style=for-the-badge)](#global-only-by-design)
 
 **[Website](https://fortunareroller.com) · [Download the latest release](https://github.com/Remezzo/Umamusume-Fortuna/releases/latest) · [Discord](https://discord.gg/wpbd3hTBDc) · [Quick start](#quick-start) · [How it works](#how-a-reroll-actually-runs)**
 
@@ -203,12 +202,6 @@ Your data folder is never touched by an update, so settings and harvested accoun
 
 ---
 
-## Global only, JP coming soon. 
-
-Fortuna is dedicated to the **Global** region. The Japanese version is not supported yet.
-
----
-
 ## Requirements
 
 - **Windows 10 / 11.**
@@ -314,7 +307,7 @@ Also from the suite: **[Un-Follower](https://github.com/Remezzo/Umamusume-Un-Fol
 
 <div align="center">
 
-**Fortuna** · part of the **Icarus Suite** · Global only
+**Fortuna** · part of the **Icarus Suite**
 
 *Not affiliated with Cygames. Umamusume: Pretty Derby is a trademark of its respective owners.*
 
