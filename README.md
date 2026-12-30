@@ -20,7 +20,12 @@
 </div>
 
 > [!TIP]
-> **Looking for club rankings or parents? Visit umas.gg, our community site!** See club rankings, trainer profiles and Team Trials, find parents and use the calculators. It is also built into Fortuna, on its own page in the sidebar. **[Go to umas.gg](https://umas.gg/)**
+> <a href="https://umas.gg/"><img src="docs/suite/umas.png" alt="umas.gg" width="92" height="92" align="left" hspace="14" /></a>
+>
+> **Meet [umas.gg](https://umas.gg/), our community site for Global players.**<br />
+> See how your club ranks, look up trainer profiles, follow Team Trials, find your next parents and plan with the calculators. It has its own page inside Fortuna too.
+>
+> [![Visit umas.gg](https://img.shields.io/badge/Visit-umas.gg-B884E0?style=for-the-badge)](https://umas.gg/)
 
 ---
 
