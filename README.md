@@ -23,9 +23,6 @@
 > [!TIP]
 > **Looking for club rankings or parents? Visit umas.gg, our community site!** See club rankings, trainer profiles and Team Trials, find parents and use the calculators. It is also built into Fortuna, on its own page in the sidebar. **[Go to umas.gg](https://umas.gg/)**
 
-> [!TIP]
-> **UmamusumeX 2.0 is out!** Play the Global or the Japanese (Steam) private server, the Japanese game in English, give yourself any Uma and card, play any patch with time travel to any day, past events, and career and rule editing. **[Get UmamusumeX 2.0](https://github.com/Remezzo/UmamusumeX/releases/latest)**
-
 ---
 
 ## New in 1.4.4
